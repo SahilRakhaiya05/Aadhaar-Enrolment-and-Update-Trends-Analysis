@@ -1,0 +1,2 @@
+metric,Month,Total_Enrolment,z_score,is_anomaly,Total_Demo_Updates,Total_Biometric_Updates
+Biometric,2025-10-01,,-2.260136837506377,True,,4582655.0

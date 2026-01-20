@@ -1,0 +1,31 @@
+metric,state,Total_Enrolment,cum_share_%,Total_Demo_Updates,Total_Biometric_Updates
+Enrolment,Uttar Pradesh,1018629.0,18.73960345876209,,
+Enrolment,Bihar,609585.0,29.954070329830447,,
+Enrolment,Madhya Pradesh,493970.0,39.04158101382305,,
+Enrolment,West Bengal,375297.0,45.945877827739636,,
+Enrolment,Maharashtra,369139.0,52.736886606366575,,
+Enrolment,Rajasthan,348458.0,59.14742934767211,,
+Enrolment,Gujarat,280549.0,64.30865783297172,,
+Enrolment,Assam,230197.0,68.54356622198937,,
+Enrolment,Karnataka,223235.0,72.6503954778978,,
+Enrolment,Tamil Nadu,220789.0,76.71222594616114,,
+Demographic,Uttar Pradesh,,17.328929089973837,8542328.0,
+Demographic,Maharashtra,,27.58267252338448,5054602.0,
+Demographic,Bihar,,37.34904180402034,4814350.0,
+Demographic,West Bengal,,45.20411292891535,3872172.0,
+Demographic,Madhya Pradesh,,51.11328617132541,2912938.0,
+Demographic,Rajasthan,,56.82908759429191,2817615.0,
+Demographic,Andhra Pradesh,,61.4857389627105,2295505.0,
+Demographic,Tamil Nadu,,65.97345497441769,2212228.0,
+Demographic,Chhattisgarh,,70.0416695853086,2005434.0,
+Demographic,Gujarat,,73.74249133084737,1824327.0,
+Biometric,Uttar Pradesh,,13.728942215078044,,9577735.0
+Biometric,Maharashtra,,26.95389876266241,,9226139.0
+Biometric,Madhya Pradesh,,35.44516624441619,,5923771.0
+Biometric,Bihar,,42.46547834496162,,4897587.0
+Biometric,Tamil Nadu,,49.19986563096147,,4698117.0
+Biometric,Rajasthan,,54.92632458465325,,3994955.0
+Biometric,Andhra Pradesh,,60.250904865961004,,3714592.0
+Biometric,Gujarat,,64.83286041136793,,3196514.0
+Biometric,Chhattisgarh,,68.6296085344264,,2648729.0
+Biometric,Karnataka,,72.40804468322399,,2635954.0
